@@ -1,0 +1,6 @@
+aws_region        = "us-east-1"
+name_prefix       = "etl"
+db_name           = "etlsource"
+db_username       = "etladmin"
+db_password       = "EtlAdminPassw0rd!"
+db_instance_class = "db.t3.micro"
